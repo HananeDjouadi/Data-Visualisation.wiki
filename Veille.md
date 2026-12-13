@@ -20,12 +20,12 @@ Share of total electricity demand used by data centers
 Le chiffre n'est pas disponible directement : il est calculé par OWID en divisant deux chiffres qui viennent de deux organismes différents. Le numérateur est l'électricité consommée par les data centers, estimée par l'IEA, et le dénominateur est toute l'électricité consommée dans la région, d'après Ember, un organisme de statistiques sur l'électricité. Une donnée représente une région (ou un pays) pour une année donnée. Il y a 6 grandes régions définies par l'IEA, 2 pays (États-Unis, Chine), le monde, et le monde sans les États-Unis ni la Chine. Pour les années, les données vont de 2020 à 2025, mais 2021 et 2022 manquent. Ce qui est compté est toute l'électricité des data centers, climatisation comprise, pour l'IA comme pour le reste. La limite principale est que les données sont des estimations et pas des mesures. De plus, les sources ne sont pas d'accord : pour 2025, 485 TWh pour l'IEA contre 790 TWh pour l'Energy Institute et S&P Global.
 
 ### Encodage visuel
-Par défaut, le graphique est une courbe par région, avec 6 entités affichées : États-Unis, Europe, monde, Chine, monde sans les États-Unis ni la Chine, et Afrique. 
+Par défaut, le graphique est une courbe par région, avec 6 entités affichées : États-Unis, Europe, monde, Chine, monde sans les États-Unis ni la Chine, et Afrique.
 
-L'année est représentée de gauche à droite : c'est un bon choix, car on lit naturellement le temps de gauche à droite.
-Le pourcentage est représenté de bas en haut, de 0 à 5 % : c'est un bon choix, parce que l'œil compare très bien des hauteurs, et l'axe commence bien à 0.
-La région est représentée par la couleur de la courbe et par son nom écrit au bout de la ligne : c'est un bon choix, car on n'a pas besoin d'aller chercher dans la légende.
-Les années disponibles sont marquées par un petit point sur la courbe : c'est un bon choix, mais les points sont très petits.
+- L'année est représentée de gauche à droite : c'est un bon choix, car on lit naturellement le temps de gauche à droite.
+- Le pourcentage est représenté de bas en haut, de 0 à 5 % : c'est un bon choix, parce que l'œil compare très bien des hauteurs, et l'axe commence bien à 0.
+- La région est représentée par la couleur de la courbe et par son nom écrit au bout de la ligne : c'est un bon choix, car on n'a pas besoin d'aller chercher dans la légende.
+- Les années disponibles sont marquées par un petit point sur la courbe : c'est un bon choix, mais les points sont très petits.
 
 Mais il y a un problème : comme il n'y a pas de données pour 2021 et 2022, la ligne relie directement 2020 à 2023, comme si l'évolution avait été régulière, alors qu'on n'en sait rien.
 
