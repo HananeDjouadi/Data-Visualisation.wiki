@@ -33,7 +33,7 @@ Ce cahier retrace les étapes du projet, ce qui a été produit à chaque étape
 
 - Retrait de la valeur « 1 ferry = 2,5 MW », qui n'avait pas de source (maquette C et texte).
 - Les valeurs inventées de la jauge (data centers 45 MW, ferries 15 MW) sont marquées d'un astérisque et signalées comme illustratives.
-- Ajout de la question 10, absente du scan de l'étape 1.
+- Ajout de la question 10, absente du scan de l'étape 1 (écrite à la main sous la question 9).
 - Ajout d'une remarque sous l'idée 6 : la taille des points ne représentera pas les MW.
 - README du dépôt complété (sujet, membres, liens vers le wiki).
 
