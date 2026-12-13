@@ -91,7 +91,7 @@ Chaque membre a analysé une visualisation existante (données, encodage, intera
 |---|---|
 | Leticia Ghilas | Nettoyage et fusion des données (uMap, RTE, Data Center Bombs) ; développement D3 de la maquette A (scénarios) |
 | Hanane Djouadi | Développement D3 des cartes (maquette B, carte de France) ; mise en ligne sur GitHub Pages |
-| Aldjia Yenek | Design et développement D3 de la maquette C (port de Marseille) ; documentation du Wiki |
+| Aldjia Yennek | Design et développement D3 de la maquette C (port de Marseille) ; documentation du Wiki |
 
 ---
 
