@@ -3,4 +3,4 @@ L’essor de l’intelligence artificielle face à la saturation du cloud et à 
 - [Document de cadrage](Document-de-cadrage)
 - [Cahier d'avancement](Cahier-d-avancement)
 - [Veille : analyses de visualisations](Veille)
-- [Peer-review : Groupe 2 sur Groupe 11](Peer-review-Groupe2-sur-Groupe11)
+- [Peer-review : Groupe 2 sur Groupe 11](Peer-review Groupe2 sur Groupe11)
